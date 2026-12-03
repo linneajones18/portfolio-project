@@ -1,0 +1,19 @@
+* {
+  font-family: "Roboto", sans-serif;
+  background-color: #444179;
+  color: white;
+}
+
+html {
+  border: 15px dotted lightblue;
+}
+
+.text {
+  text-align: center;
+}
+
+#iris-title {
+  display: block;
+  margin: 0 auto;
+  font-family: "Edu QLD Hand";
+}

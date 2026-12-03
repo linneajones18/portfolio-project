@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Survey Form</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Edu+QLD+Hand:wght@400..700&family=Racing+Sans+One&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Edu+QLD+Hand:wght@400..700&family=McLaren&family=Orbitron:wght@400..900&family=Racing+Sans+One&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+  </head>
+
+  <body>
+    <header>
+      <h1 id="title">Formula 1 Grand Prix Ticket Giveaway</title></h1>
+    </header>
+    <main>
+      <figure>
+        <img src="https://img.youtube.com/vi/y42PI9peurI/maxresdefault.jpg" alt="formula 1 logo">
+        <figcaption>
+          <cite>
+            F1 Formula 1 Logo Review Critique by Chris Do. 
+            Source: <a href="https://thefutur.com/content/f1-formula-1-logo-review-critique" target="_blank">thefutur</a>.
+          </cite>
+        </figcaption>
+      </figure>
+      <p id="description">Please enter your contact information and preferences to be entered to win tickets to your favorite F1 Grand Prix</p>
+      <form id="survey-form">
+        <fieldset class="selectables">
+          <legend>Contact Information</legend>
+          <label id="name-label" for="name">Name:</label>
+          <input id="name" type="text" placeholder="Jane Doe" required>
+
+          <label id="email-label" for="email" >Email:</label>
+          <input id="email" type="email" placeholder="person@email.com" required>
+
+          <label id="number-label" for="number">Age (Optional):</label>
+          <input id="number" type="number" min=18 max=200 placeholder="18+">
+
+          <label id=country-label" for="dropdown">Country:</label>
+          <select id="dropdown">
+            <option value="usa">United States</option>
+            <option value="canada">Canada</option>
+            <option value="mexico">Mexico</option>
+            <option value="uk">United Kingdom</option>
+            <option value="france">France</option>
+            <option value="philippines">Philippines</option>
+            <option value="malaysia">Malaysia</option>
+          </select>
+        </fieldset>
+
+        <fieldset class="selectables">
+          <legend>Race Prefernces</legend>
+          <label for="race-format" id="race-format-label" class="grid-label">Which race format would you like tickets for?</label>
+          <label for="f1" id="f1-label">F1</label>
+          <input type="radio" name="race-format" id="f1" value="f1">
+
+          <label for="f1a" label="f1a-label">F1 Academy</label>
+          <input type="radio" name="race-format" id="f1a" value="f1a">
+
+          <label for="f2" id="f2-label">F2</label>
+          <input type="radio" name="race-format" id="f2" value="f2">
+
+          <label for="f3" id="f3-label">F3</label>
+          <input type="radio" name="race-format" id="f3" value="f3">
+
+          <label for="f4" id="f4-label">F4</label>
+          <input type="radio" name="race-format" id="f4" value="f4">
+
+          <label id="track-label" class="grid-label">Which track?</label>
+          <label for="monaco" id="monaco-label">Monaco</label>
+          <input type="checkbox" id="monaco" value="monaco">
+
+          <label for="cota" id="cota-label">COTA</label>
+          <input type="checkbox" id="cota" value="cota">
+
+          <label for="china" id="china-label">China</label>
+          <input type="checkbox" id="china" value="china">
+
+          <label for="melbourne" id="melbourne-label">Melbourne</label>
+          <input type="checkbox" id="melbourne" value="melbourne">
+
+          <label for="malaysia" id="malaysia-label">Malaysia</label>
+          <input type="checkbox" id="malaysia" value="malaysia">
+
+          <label for="baku" id="baku-label">Baku</label>
+          <input type="checkbox" id="baku" value="baku">
+
+          <label for="abu-dhabi" id="abu-dhabi-label">Abu Dhabi</label>
+          <input type="checkbox" id="abu-dhabi" value="abu-dhabi">
+
+          <label for="silverstone" id="silverstone-label">Silverstone</label>
+          <input type="checkbox" id="silverstone" value="silverstone">
+        </fieldset>
+
+        <fieldset class="textbox">
+          <label for="reason" id="reason-label">Tell us what free GP tickets would mean to you:</label>
+          <textarea id="reason"></textarea>
+        </fieldset>
+
+        <button id="submit" type="submit">Submit</button>
+      </form>
+    </main>
+
+    <footer>
+      Linnea Jones
+      <br>
+      10.04.2026 - Fall 2026
+    </footer>
+  </body>
+</html>

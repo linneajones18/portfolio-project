@@ -1,0 +1,252 @@
+
+/* selects all content */
+body {
+  font-family: Mouse Memoirs, sans-serif;
+  font-size: 18px;
+  background-color: #D13024;
+}
+
+
+/* selects header */
+header {
+  font-family: Bangers, sans-serif;
+  rotate: -8deg;
+}
+
+/* selects all h1 */
+h1 {
+  text-align: center;
+  color: #fffadc;
+  text-shadow: 4px 4px 0px black;
+  font-size: 4.5rem;
+  padding: 0;
+  margin: 30px auto 0 auto;
+}
+
+/* selects id sub-head */
+#sub-head {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+
+  color: #fce824;
+  -webkit-text-stroke: 0.3px black;
+
+  width: 60%;
+  padding: 0;
+  margin-top: 0;
+  gap: 10px;
+}
+
+/* selects id intro */
+#intro {
+  font-size: medium;
+  width: 20px;
+}
+
+/* selects id dain-jones */
+#dain-jones {
+  font-size: x-large;
+  align-self: center;
+}
+
+
+
+
+/* selects main content */
+main {
+  background-color: #fffadc;
+  border-radius: 10px;
+  border: 3.5px solid black;
+  margin: 5px;
+  padding: 15px;
+  min-height: 100vh; /* makes it fill up rest of page */
+}
+
+/* selects ids about and caption */
+#about, caption {
+  font-family: Bangers, sans-serif;
+  color: #fce824;
+  -webkit-text-stroke: 0.3px black;
+  font-size: 2rem;
+  text-decoration: underline;
+  text-decoration-color: #D13024;
+  margin: auto;
+}
+
+/* selects ps */
+p {
+  margin: 10px auto;
+  padding: 0;
+}
+
+
+
+
+/* selects table caption */
+caption {
+  -webkit-text-stroke: 1.5px black;
+  margin: 10px auto 5px auto;
+  text-align: left;
+}
+
+/* selects table */
+table {
+  margin-top: 10px;
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* selects table and table entries */
+table, td, th {
+  border: 2px solid black;
+  border-radius: 3px;
+}
+
+/* selects table header row */
+thead {
+  background-color: #D13024;
+  color: white;
+  -webkit-text-stroke: 0.3px black;
+  font-size: 1.75rem;
+}
+
+/* selects every other table row */
+tr:nth-child(even) {
+  /* doesn't apply since the other targeters are overriding it 
+  but the other targeters were requirements of FCC so I 
+  couldn't remove them */
+  background-color: #f2f2f2;
+}
+
+/* selects table rows when the user is hovering over them */
+tr:hover td {
+  background-color: #A090AD !important;
+  background-image: none;
+}
+
+/* selects table rows with class = read */
+tr[class="read"] {
+  background-image: linear-gradient(to top, #fffadc 30%, #99DE4B 50%, #fffadc 70%);
+}
+
+/* selects table rows with class = to-read */
+tr[class="to-read"] {
+  background-image: linear-gradient(to top, #fffadc 30%, #54b7d4 50%, #fffadc 70%);
+}
+
+/* selects table rows with class = in-progress */
+tr[class="in-progress"] {
+  background-image: linear-gradient(to top, #fffadc 30%, #fce824 50%, #fffadc 70%);
+}
+
+/* selects table entries that contain span elements */
+td:has(span) {
+  background-color: #fffadc;
+}
+
+/* selects span elements */
+span {
+  display: inline-block;
+}
+
+/* spans with class = status that are within table rows with class = to-read */
+tr[class="to-read"] span[class="status"] {
+  border: solid black;
+  background-image: linear-gradient(to top, #54b7d4, #54b7d4);
+}
+
+/* spans with class = status that are within table rows with class = read */
+tr[class="read"] span[class="status"] {
+  border: solid black;
+  background-image: linear-gradient(to top, #99DE4B, #99DE4B);  
+}
+
+/* spans with class = status that are within table rows with class = in-progress */
+tr[class="in-progress"] span[class="status"] {
+  border: solid black;
+  background-image: linear-gradient(to top, #fce824, #fce824);
+}
+
+/* selects spans with class = status and spans with class beginning with rate */
+span[class="status"], span[class^="rate"] {
+  height: auto;
+  width: auto;
+  padding: 5px;
+  display: flex;
+  justify-content: space-evenly;
+}
+
+/* selects spans who are direct children of spans with class beginning with rate */
+span[class^="rate"] > span {
+  border: solid black;
+  margin: 1px;
+  border-radius: 2px;
+  height: 12px;
+  width: 12px;
+  background-color: #fffadc;
+}
+
+/* here I wanted the rate buttons to be solid colors because it looked better
+    but in order to pass both FCC and the validator, I had to use a linear 
+    gradient with at least two colors so I used the same color twice */
+
+/* selects the first span element inside a span element with class containing one*/
+span[class~="one"] span:first-child {
+  background-image: linear-gradient(to right, #D13024, #D13024);
+}
+
+/* selects the first two span element inside a span element with class containing two*/
+span[class~="two"] span:first-child, span[class~="two"] span:nth-child(2) {
+  background-image: linear-gradient(to right, #D13024, #D13024)
+}
+
+/* selects the first three span element inside a span element with class containing three*/
+span[class~="three"] span {
+  background-image: linear-gradient(to right, #D13024, #D13024)
+}
+
+
+
+/* selects id = counts */
+#counts {
+  margin: 15px 0;
+  padding: 20px 0;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 10px;
+}
+
+/* selects divs inside elements with id = counts */
+#counts div {
+  width: 150px;
+  height: 30px;
+}
+
+/* selects h3s */
+h3 {
+  margin: 2px auto;
+  text-align: center;
+  font-weight: normal;
+  font-size: 1.5rem;
+}
+
+/* selects id = read-count */
+#read-count {
+  border: solid black;
+  background-color: #99DE4B; 
+}
+
+/* selects id = in-progress-count */
+#in-progress-count {
+  border: solid black;
+  background-color: #fce824;
+}
+
+/* selects id = to-read-count */
+#to-read-count {
+  border: solid black;
+  background-color: #54b7d4;
+}

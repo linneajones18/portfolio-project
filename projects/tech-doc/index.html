@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="styles.css">
+    <title>Working with GitHub</title>
+    <meta name="description" content="GitHub is arguably the most crucial technology for aspiring programmers to understand, learn how to use it and all about its uses on this site.">
+  </head>
+
+  <body>
+    <main id="main-doc">
+      <nav id="navbar">
+        <header id="nav-header"><span>Working with GitHub</span></header>
+        <a class="nav-link" href="#introduction">Introduction</a>
+        <a class="nav-link" href="#before_you_start">Before You start</a>
+        <a class="nav-link" href="#how_it_works">How it works</a>
+        <a class="nav-link" href="#pros_and_cons">Pros and Cons</a>
+        <a class="nav-link" href="#resources_and_tips">Resources and tips</a>
+        <a id="github-link-container" href="https://github.com/" target="_blank"><img id="github-link" src="https://cdn.pixabay.com/photo/2022/01/30/13/33/github-6980894_640.png" alt="Click to visit GitHub.com"></a>
+      </nav>
+      <div id="content">
+        <h1>Working with GitHub</h1>
+        <section class="main-section" id="introduction">
+          <header><h2>Introduction</h2></header>
+          <p>GitHub is one of the most crucial technologies for aspiring programmers to understand. Its primary use is using Git for version control, which is how programmers save their work and gives them the ability to look past at different versions of their code and revert to previous versions if necessary.</p>
+          <p>However, although it is most known for version control, GitHub provides programmers with other functionalities as well. It also has project management features which allow groups to track project progress and individual responsibilities. Additionally, GitHub can be used to deploy front end websites using GitHub Pages. GitHub has many other helpful features, which is why they are the leader in version control in the software industry.</p>
+        </section>
+
+        <section class="main-section" id="before_you_start">
+          <header><h2>Before you start</h2></header>
+          <p>To understand Git and working with GitHub, it will be helpful to have a background working with the following skills:</p>
+          <ul>
+            <li>Programming</li>
+            <li>Basic computer literacy</li>
+            <li>Writing commands to terminals</li>
+            <li>Rreading English</li>
+            <li>Writing English</li>
+          </ul>
+        </section>
+
+        <section class="main-section" id="how_it_works">
+          <header><h2>How it works</h2></header>
+          <p>The first step in using GitHub is to set it up. Start by downloading Git. Then, once Git is installed on your machine, open up a terminal and enter the following commands (make sure to use the email connected to your GitHub account):</p>
+          <div class="code-block">
+            <code>
+              git config --global user.name "your_GitHub_username"
+            </code>
+            <br>
+            <code>
+              git config --global user.email "your_email@example.com"
+            </code>
+          </div>
+          <p>After you've entered the above commands, you should research your IDE specific method of logging into Git.</p>
+          <p>Now that you have linked your Github to your IDE, you can now create your first repository! This can be done in two ways. First, is by going to GitHub on the web and creating a new repository, this is best if you have not created any parts of the project yet. Once the repository is created, click <i>Code</i> button highlighted below:</p>
+          <img id="code-img" src="https://i.postimg.cc/7LrPp2LF/code.png" alt="demonstration of the location of the code button on GitHub repositories.">
+          <p>Then copy the https link. Now, return to your terminal, navigate to the folder you'd like the code to reside in, and enter the following command:</p>
+          <div class="code-block">
+            <code>
+              git clone https://github.com/your_username/example_repository.git
+            </code>
+          </div>
+          <p>The second method of creating a repository is best for if you have already started working on your project. You start by opening up a terminal and navigating to your project folder. Then enter the following commands:</p>
+          <div class="code-block">
+            <code>git init</code>
+            <br>
+            <code>git add -A</code>
+            <br>
+            <code>git commit -m "First commit"</code>
+            <br>
+            <code>git push -u origin main</code>
+          </div>
+          <p>Now that you have your repository running, you can check the status and add to it by running the following commands:</p>
+          <div class="code-block">
+            <code>git status</code>
+            <br>
+            <code>git add -A</code>
+            <br>
+            <code>git commit -m "next commit"</code>
+            <br>
+            <code>git push</code>
+          </div>
+          <p>Congrats! You've now set up your very first git repository. Happy coding!</p>
+        </section>
+
+        <section class="main-section" id="pros_and_cons">
+          <header><h2>Pros and Cons</h2></header>
+          <p>Some of the pros of using Git with GitHub for projects are version control and collaboration. Git is a pivotal tool in allowing programmers to revert changes in their code. Using GitHub also makes collaborating on the same code incredibly easier, as multiple GitHub users can clone, push, and pull to one repository. However, with the pro come a few disadvantages. For example, it can be difficult to pick up quickly as a beginner. Git has a lot of different commands available, so it's best to get comfortable with the basics: pushing and pulling, before learning the more advanced commands. Another drawback is security. If you make your repository public, it is very important to keep sensitive files hidden in a .gitignore file, otherwise they will be published to the internet for anyone to stumble upon.</p>
+
+        </section>
+
+        <section class="main-section" id="resources_and_tips">
+          <header><h2>Resources and tips</h2></header>
+          <p>My advice for anyone new to working with Git or GitHub is to start with the basic commands used in this tutorial. Once you have those down and a good understanding of the flow of Git, slowly start to experiment with more advanced commands such as reverts and merges. Listed below are some helpful resources for beginners looking to learn more about working with Git.</p>
+          <ul>
+            <li><a href="https://docs.github.com/en/get-started/using-github/github-flow" target="_blank">GitHub Docs</a> - GitHub's own documentation with guides on almost every GitHub functionality.</li>
+            <li><a href="https://web.archive.org/web/20150301060509/http://hoth.entp.com/output/git_for_designers.html" target="_blank">Git for Designers</a> - a conceptual tutorial to understand what Git does and how it does it</li>
+            <li><a href="https://www.w3schools.com/git/" target="_blank">W3 Schools Git Tutorial</a> - a guide with practice exercises to learn how to use Git</li>
+          </ul>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>

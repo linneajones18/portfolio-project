@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="description" content="View Dain Jones' lifetime comic book collection. Including books he had in the past but has since sold, and books he is still interested in acquiring.">
+  <title>Dain's Comic Collection</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Boogaloo&family=Bubblegum+Sans&family=Mouse+Memoirs&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <header>
+    <h1>Book Inventory</h1>
+    <h2 id="sub-head"><span id="intro">For The...</span><span id="dain-jones">Dain Jones</span></h2>
+  </header>
+  <main>
+    <h2 id="about">About</h2>
+    <p>My page is about cataloging a comic book collection, so I chose to base the look of the page off of classic comics. I chose this theme because I've actually built a full stack book tracking application before so I wanted to find a way to branch out and make this unique from that project. I ran into some trouble along the way, for example I wanted to add columns to the table, change the rating system to a 'condition' system of the comic books, and make the statuses be about the book ownership status, to make the page unique, but the FCC tests would not pass when I implemented those features so I ended up scrapping them. When a visitor browses the table, they will find information about comic books that the theoretical client owns and his personal ratings of them.</p>
+    <table>
+      <caption>Dain Jones' Comic Book Collection</caption>
+      <thead scope="col">
+        <th>Title</th>
+        <th>Author</th>
+        <th>Category</th>
+        <th>Status</th>
+        <th>Rate</th>
+      </thead>
+
+      <tbody>
+        <tr class="read">
+          <td>Incredible Hulk #181</td>
+          <td>Lee Wein</td>
+          <td>Superhero</td>
+          <td><span class="status">Read</span></td>
+          <td><span class="rate three"><span></span><span></span><span></span></span></td>
+        </tr>
+
+        <tr class="to-read">
+          <td>Tip Top Comics #173</td>
+          <td>Charles M. Schulz</td>
+          <td>Children's</td>
+          <td><span class="status">To Read</span></td>
+          <td><span class="rate three"><span></span><span></span><span></span></span></td>
+        </tr>
+
+        <tr class="to-read">
+          <td>Tip Topper #17</td>
+          <td>Ernie Bushmiller</td>
+          <td>Children's</td>
+          <td><span class="status">To Read</span></td>
+          <td><span class="rate three"><span></span><span></span><span></span></span></td>
+        </tr>
+
+        <tr class="read">
+          <td>The Uncanny X-Men #145</td>
+          <td>Chris Claremont</td>
+          <td>Superhero</td>
+          <td><span class="status">Read</span></td>
+          <td><span class="rate two"><span></span><span></span><span></span></span></td>
+        </tr>
+
+        <tr class="in-progress">
+          <td>Journey into Mystery #122</td>
+          <td>Stan Lee</td>
+          <td>Superhero</td>
+          <td><span class="status">In Progress</span></td>
+          <td><span class="rate two"><span></span><span></span><span></span></span></td>
+        </tr>
+
+        <tr class="to-read">
+          <td>The Mighty Thor #300</td>
+          <td>Mark Guenwald</td>
+          <td>Superhero</td>
+          <td><span class="status">To Read</span></td>
+          <td><span class="rate one"><span></span><span></span><span></span></span></td>
+        </tr>
+
+        <tr class="in-progress">
+          <td>Uncanny X-Men #147</td>
+          <td>Chris Claremont</td>
+          <td>Superhero</td>
+          <td><span class="status">In Progress</span></td>
+          <td><span class="rate two"><span></span><span></span><span></span></span></td>
+        </tr>
+
+        <tr class="to-read">
+          <td>Uncanny X-Men #150</td>
+          <td>Chris Claremont</td>
+          <td>Superhero</td>
+          <td><span class="status">To Read</span></td>
+          <td><span class="rate one"><span></span><span></span><span></span></span></td>
+        </tr>
+      </tbody>
+    </table>
+    <div id="counts">
+      <div id="in-progress-count">
+        <h3>In Progress: 2</h3>
+      </div>
+      <div id="read-count">
+        <h3>Read: 2</h3>
+      </div>
+      <div id="to-read-count">
+        <h3>To Read: 4</h3>
+      </div>
+    </div>
+  </main>
+</body>
+
+</html>

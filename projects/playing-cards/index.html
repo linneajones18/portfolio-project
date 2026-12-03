@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Playing Cards</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=MedievalSharp&family=Modern+Antiqua&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <header>
+      <h1>Dutch Blitz</h1>
+    </header>
+
+    <main id="playing-cards">
+      <div id="description">
+        <p>
+          Dutch Blitz is essentially a multiplayer, speedier version of
+          Solitaire. Each player has their own deck of cards with a recognizable
+          symbol on the back to distinguish between decks. Each player deals 3
+          cards face up in a row in front of them, and 10 cards face up in a
+          pile to the right of their row. The goal is to get rid of the 10 card
+          face up pile. This is achieved by playing them in the center of the
+          table.
+        </p>
+
+        <p>
+          Each card has a color, a number, and either a boy or a girl symbol.
+          Players start the game by placing any 1s in the center of the table.
+          Then, if a player has a 2 of the same color, they place their card on
+          top - and try to do it before anyone else in order to get rid of their
+          deck. Then 3, then 4, and so on up to 10. Essentially, the center of
+          the table gets filled with single colored piles of cards 1-10. To get
+          rid of cards, players either have in their hand, on their solitaire
+          row, or on the top of their face up pile. Players draw 3 cards at a
+          time from their deck, but must play them in the order they were drawn.
+          If they can't play any of them, they put them in a discard pile -
+          which becomes the deck again (without shuffling) once the first deck
+          runs out. Additionally, players can use their solitaire board to store
+          cards until they find a place for them in the center of the table. In
+          order to do this, it must be in ascending order of number, and it must
+          alternate each card between boy and girl symbols.
+        </p>
+
+        <p>
+          The goal is to completely empty your face up pile by either placing
+          them in the center or on your solitaire row. The first person to do so
+          yells
+          <i>"Blitz"</i>. Then, all of the cards from the center are piled
+          together, divided by deck, and counted. Each card is 1 point, and each
+          card remaining in the face up pile is -3 points. Each player's points
+          is totaled for the round, and then the game begins again. This
+          continues until a winner is determined, typically the first person to
+          accumulate 75 points.
+        </p>
+      </div>
+      <div class="card" id="card1">
+        <div class="left">
+          <h2>4</h2>
+          <img src="boy.svg" class="person" alt="boy running" />
+        </div>
+
+        <div class="middle">
+          <div class="circle-border">
+            <img src="circle2.svg" class="circle" alt="mosaic circle" />
+          </div>
+        </div>
+
+        <div class="right">
+          <h2>4</h2>
+          <img src="boy.svg" class="person" alt="boy running" />
+        </div>
+      </div>
+
+      <div class="card" id="card2">
+        <div class="left">
+          <h2>9</h2>
+          <img src="girl.svg" class="person" alt="girl jumping" />
+        </div>
+
+        <div class="middle">
+          <div class="circle-border">
+            <img src="circle2.svg" class="circle" alt="mosaic circle" />
+          </div>
+        </div>
+
+        <div class="right">
+          <h2>9</h2>
+          <img src="girl.svg" class="person" alt="girl jumping" />
+        </div>
+      </div>
+
+      <div class="card" id="card3">
+        <div class="left">
+          <h2>2</h2>
+          <img src="boy.svg" class="person" alt="boy jumping" />
+        </div>
+        <div class="middle">
+          <div class="circle-border">
+            <img src="circle2.svg" class="circle" alt="mosaic circle" />
+          </div>
+        </div>
+        <div class="right">
+          <h2>2</h2>
+          <img src="boy.svg" class="person" alt="boy jumping" />
+        </div>
+      </div>
+
+      <div class="card" id="card4">
+        <div class="left">
+          <h2>7</h2>
+          <img src="girl.svg" class="person" alt="girl jumping" />
+        </div>
+
+        <div class="middle">
+          <div class="circle-border">
+            <img src="circle2.svg" class="circle" alt="mosaic circle" />
+          </div>
+        </div>
+
+        <div class="right">
+          <h2>7</h2>
+          <img src="girl.svg" class="person" alt="girl jumping" />
+        </div>
+      </div>
+    </main>
+
+    <footer>Linnea Jones - DEV 289 - 10.25.26</footer>
+  </body>
+</html>

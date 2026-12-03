@@ -1,0 +1,115 @@
+html {
+  font-family: Modern Antiqua, sans-serif;
+}
+
+header {
+  text-align: center;
+  text-decoration: underline;
+  width: 100%;
+}
+
+h1, h2 {
+  font-family: MedievalSharp, sans-serif;
+}
+
+#playing-cards {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: stretch;
+  width: 100%;
+  margin: 10px;
+  margin-bottom: 30px;
+}
+
+.card {
+  display: flex;
+  justify-content: space-between;
+  width: 250px;
+  height: 400px;
+  padding: 5px 10px 5px;
+  border-radius: 10px;
+  border: 3px solid white;
+  box-shadow: 0 0 0 3px; black;
+}
+
+#card1 {
+  background: #fd494a;
+}
+
+#card2 {
+  background: #0069c5;
+}
+
+#card3 {
+  background: #01964a;
+}
+
+#card4 {
+  background: #fed817d1;
+}
+
+.left {
+  align-self: flex-start;
+  margin-right: -30px;
+}
+
+.middle {
+  align-self: center;
+  display: flex;
+  flex-direction: column;
+}
+
+.right {
+  align-self: flex-end;
+  rotate: 180deg;
+  margin-left: -30px;
+}
+
+.left,
+.right {
+  width: 50px;
+  display: flex;
+  flex-direction: column;
+}
+
+h2 {
+  margin-top: 0;
+  margin-bottom: 0;
+  align-self: center;
+  font-size: xx-large;
+  text-decoration: underline;
+  color: white;
+  text-shadow: 2px 2px black;
+}
+
+.person {
+  height: 50px;
+  width: auto;
+}
+
+.circle {
+  width: 200px;
+}
+
+.circle-border {
+  width: 210px;
+  background: white;
+  align-items: center;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+}
+
+footer {
+  position: fixed;
+  bottom: 0;
+  height: 20px;
+  background-color: black;
+  color: white;
+  width: 100%;
+  left: 0;
+  padding-left: 2px;
+}
