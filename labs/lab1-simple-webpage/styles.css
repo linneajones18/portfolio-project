@@ -17,3 +17,31 @@ html {
   margin: 0 auto;
   font-family: "Edu QLD Hand";
 }
+
+footer {
+  padding-bottom: 15px;
+}
+
+#back-button {
+  box-sizing: border-box;
+  position: fixed;
+  background: #284B63;
+  color: #e8e8e8;
+  text-decoration: none;
+  bottom: 10px;
+  left: 10px;
+  font-family: sans-serif;
+  font-weight: bold;
+  width: 160px;
+  height: 35px;
+  text-align: center;
+  padding-top: 8px;
+}
+
+#back-button:hover {
+  box-sizing: border-box;
+  background-color: #e8e8e8;
+  border: 5px solid #284B63;
+  color: #284B63;
+  padding-top: 3px;
+}

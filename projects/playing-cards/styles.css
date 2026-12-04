@@ -32,7 +32,7 @@ h1, h2 {
   padding: 5px 10px 5px;
   border-radius: 10px;
   border: 3px solid white;
-  box-shadow: 0 0 0 3px; black;
+  box-shadow: 0 0 0 3px black;
 }
 
 #card1 {
@@ -112,4 +112,28 @@ footer {
   width: 100%;
   left: 0;
   padding-left: 2px;
+}
+
+#back-button {
+  box-sizing: border-box;
+  position: fixed;
+  background: #284B63;
+  color: #e8e8e8;
+  text-decoration: none;
+  bottom: 30px;
+  left: 5px;
+  font-family: sans-serif;
+  font-weight: bold;
+  width: 160px;
+  height: 35px;
+  text-align: center;
+  padding-top: 8px;
+}
+
+#back-button:hover {
+  box-sizing: border-box;
+  background-color: #e8e8e8;
+  border: 5px solid #284B63;
+  color: #284B63;
+  padding-top: 3px;
 }

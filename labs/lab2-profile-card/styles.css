@@ -69,3 +69,28 @@ h2 {
   border: 2px solid #89b2bd;
   border-radius: 8px;
 }
+
+#back-button {
+  box-sizing: border-box;
+  position: fixed;
+  background: #284B63;
+  color: #e8e8e8;
+  text-decoration: none;
+  bottom: 10px;
+  left: 10px;
+  font-family: sans-serif;
+  font-weight: bold;
+  width: 160px;
+  height: 35px;
+  text-align: center;
+  padding-top: 2px;
+}
+
+#back-button:hover {
+  box-sizing: border-box;
+  background-color: #e8e8e8;
+  border: 5px solid #284B63;
+  color: #284B63;
+  padding-bottom: 30px;
+  height: 20px;
+}
